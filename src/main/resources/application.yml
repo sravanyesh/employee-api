@@ -1,0 +1,29 @@
+server:
+  port: 8080
+spring:
+  security:
+    user:
+      name: "sravan"
+      password: "1234"
+  #  config:
+  #    import: application_prod.yml
+  #  profiles:
+  #    active: prod
+  datasource:
+    url: jdbc:mysql://localhost:3306/employee
+    username: root
+    password: root
+  jpa:
+    properties:
+      hibernate:
+        ddl-auto: validate
+        format_sql: true
+    show-sql: true
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+    com:
+      example:
+        employee: DEBUG
